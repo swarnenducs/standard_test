@@ -1,0 +1,147 @@
+[
+  {
+    "name": "AZURE_OPENAI_ENDPOINT",
+    "value": "https://ipp-ai-foundry-resource.openai.azure.com/openai/v1",
+    "slotSetting": false
+  },
+  {
+    "name": "AZURE_OPENAI_API_KEY",
+    "value": "<your-azure-openai-api-key>",
+    "slotSetting": false
+  },
+  {
+    "name": "AZURE_OPENAI_DEPLOYMENT",
+    "value": "gpt-5.4-mini",
+    "slotSetting": false
+  },
+  {
+    "name": "AZURE_OPENAI_CHAT_DEPLOYMENT_NAME",
+    "value": "gpt-4.1-mini",
+    "slotSetting": false
+  },
+  {
+    "name": "AZURE_OPENAI_USE_AZ_LOGIN",
+    "value": "false",
+    "slotSetting": false
+  },
+  {
+    "name": "AZURE_OPENAI_PREFER_CLI_CREDENTIAL",
+    "value": "false",
+    "slotSetting": false
+  },
+  {
+    "name": "AZURE_OPENAI_API_VERSION",
+    "value": "2024-12-01-preview",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_SQL_SERVER",
+    "value": "oblimvxyoekublnq3adrad7lqq-e4vjlieim2be5bdi6yu6u2m23e.datawarehouse.fabric.microsoft.com",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_SQL_DATABASE",
+    "value": "lh_pricing_data_consumption",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_PREFER_CLI_CREDENTIAL",
+    "value": "false",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_ODBC_DRIVER",
+    "value": "ODBC Driver 18 for SQL Server",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_DRY_RUN",
+    "value": "false",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_MAX_ROWS",
+    "value": "100",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_LOGIN_TIMEOUT_SECONDS",
+    "value": "30",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_QUERY_TIMEOUT_SECONDS",
+    "value": "90",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_MAX_RETRIES",
+    "value": "1",
+    "slotSetting": false
+  },
+  {
+    "name": "FABRIC_RETRY_BACKOFF_SECONDS",
+    "value": "2",
+    "slotSetting": false
+  },
+  {
+    "name": "PYTHONUNBUFFERED",
+    "value": "1",
+    "slotSetting": false
+  },
+  {
+    "name": "LOG_LEVEL",
+    "value": "DEBUG",
+    "slotSetting": false
+  },
+  {
+    "name": "LLM_PROVIDER",
+    "value": "azure_openai",
+    "slotSetting": false
+  },
+  {
+    "name": "LLM_TEMPERATURE",
+    "value": "0.1",
+    "slotSetting": false
+  },
+  {
+    "name": "LLM_TIMEOUT_S",
+    "value": "60",
+    "slotSetting": false
+  },
+  {
+    "name": "LLM_MAX_RETRIES",
+    "value": "0",
+    "slotSetting": false
+  },
+  {
+    "name": "ONTOLOGY_DIR",
+    "value": "/home/data/ontology",
+    "slotSetting": false
+  },
+  {
+    "name": "RESULTS_DIR",
+    "value": "/home/data/results",
+    "slotSetting": false
+  },
+  {
+    "name": "MAX_CONCURRENCY",
+    "value": "1",
+    "slotSetting": false
+  },
+  {
+    "name": "UI_CONCURRENCY_LIMIT",
+    "value": "4",
+    "slotSetting": false
+  },
+  {
+    "name": "SCM_DO_BUILD_DURING_DEPLOYMENT",
+    "value": "true",
+    "slotSetting": false
+  },
+  {
+    "name": "WEBSITES_CONTAINER_START_TIME_LIMIT",
+    "value": "600",
+    "slotSetting": false
+  }
+]

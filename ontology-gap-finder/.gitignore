@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+data/ontology/
+data/results/*
+!data/results/.gitkeep
+deploy.zip
+azure-webapp-settings.json

@@ -1,0 +1,13 @@
+langgraph>=0.2.50
+langchain-core>=0.3.20
+langchain-openai>=0.2.10
+gradio>=4.44,<6
+pydantic>=2.7
+pydantic-settings>=2.4
+python-dotenv>=1.0
+PyYAML>=6.0
+sqlglot>=25.0
+pandas>=2.0
+pytest>=8.0
+pyodbc>=5.1
+azure-identity>=1.17
